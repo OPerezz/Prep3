@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">biggerNumber</string>
+    <string name="etInicial">Grandeza dos numeros</string>
+    <string name="etInsert">Insira o numero</string>
+    <string name="etIndex">20</string>
+    <string name="etButton">Enviar numero</string>
+    <string name="etBigger">Maior Numero é:</string>
+    <string name="etMinor">Menor Numero é:</string>
+</resources>

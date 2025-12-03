@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/etNumber"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/etInicial"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="100dp"
+        android:text="@string/etInicial"
+        android:textSize="30sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/etBigger"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="100dp"
+        android:text="@string/etBigger"
+        android:textColor="#1A1919"
+        android:textSize="16sp"
+        app:layout_constraintEnd_toEndOf="@+id/etButton"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/etButton" />
+
+    <TextView
+        android:id="@+id/etMinor"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="100dp"
+        android:text="@string/etMinor"
+        android:textSize="16sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="@+id/etButton"
+        app:layout_constraintTop_toBottomOf="@+id/etButton" />
+
+    <Button
+        android:id="@+id/etButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:text="@string/etButton"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/etInsert" />
+
+    <TextView
+        android:id="@+id/etNumberBigger"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15sp"
+        app:layout_constraintEnd_toEndOf="@+id/etBigger"
+        app:layout_constraintStart_toStartOf="@+id/etBigger"
+        app:layout_constraintTop_toBottomOf="@+id/etBigger" />
+
+    <TextView
+        android:id="@+id/etNumberMinor"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15sp"
+        app:layout_constraintEnd_toEndOf="@+id/etMinor"
+        app:layout_constraintStart_toStartOf="@+id/etMinor"
+        app:layout_constraintTop_toBottomOf="@+id/etMinor" />
+
+    <TextView
+        android:id="@+id/etIndex"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/etIndex"
+        app:layout_constraintBottom_toBottomOf="@+id/etInsert"
+        app:layout_constraintEnd_toStartOf="@+id/etInsert"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/etInsert" />
+
+    <EditText
+        android:id="@+id/etInsert"
+        android:layout_width="wrap_content"
+        android:layout_height="48dp"
+        android:layout_marginTop="100dp"
+        android:ems="10"
+        android:hint="@string/etInsert"
+        android:inputType="number"
+        android:importantForAutofill="no"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="@+id/etInicial"
+        app:layout_constraintTop_toBottomOf="@+id/etInicial" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
